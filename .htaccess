@@ -1,0 +1,14 @@
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # Tambahkan baris ini agar Apache tahu di mana root folder aplikasi Anda
+    RewriteBase /WPPL-kelompok5-develop/
+
+    # Jika folder fisik tidak ada
+    RewriteCond %{REQUEST_FILENAME} !-d
+    # Jika file fisik tidak ada
+    RewriteCond %{REQUEST_FILENAME} !-f
+    
+    # Arahkan semua request ke index.php
+    RewriteRule ^(.*)$ index.php [QSA,L]
+</IfModule>

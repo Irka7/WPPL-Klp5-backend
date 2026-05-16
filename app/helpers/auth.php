@@ -1,60 +1,54 @@
 <?php
-
+// Pastikan session sudah menyala
 if (session_status() === PHP_SESSION_NONE) {
     session_start();
 }
 
-// Cek apakah user sudah login
-function isLoggedIn(): bool {
-    return isset($_SESSION['user_id']) && isset($_SESSION['role']);
+// Mengecek apakah ada data user di session
+function isLoggedIn() {
+    return isset($_SESSION['user']);
 }
 
-// Ambil data user yang sedang login
-function currentUser(): array|null {
-    if (!isLoggedIn()) return null;
-    return [
-        'id_user' => $_SESSION['user_id'],
-        'role'    => $_SESSION['role'],
-        'nama'    => $_SESSION['nama'] ?? '',
+// Mengambil role user yang sedang login
+function currentRole() {
+    return $_SESSION['user']['role'] ?? null;
+}
+
+// Menyimpan data saat login berhasil (dipanggil di AuthController)
+function loginUser($user, $nama) {
+    $_SESSION['user'] = [
+        'id_user' => $user['id_user'],
+        'email'   => $user['email'],
+        'role'    => $user['role'],
+        'nama'    => $nama
     ];
 }
 
-// Ambil role user yang sedang login
-function currentRole(): string|null {
-    return $_SESSION['role'] ?? null;
-}
-
-// Paksa login — redirect ke login jika belum login
-function requireLogin(): void {
+// ----------------------------------------------------
+// INI ADALAH FUNGSI UNTUK MEMAKSA REDIRECT KE LOGIN
+// ----------------------------------------------------
+function requireAuth() {
     if (!isLoggedIn()) {
-        header('Location: /auth/login.php');
+        // Jika belum login, tendang ke halaman login
+        header("Location: /WPPL-kelompok5-develop/login");
         exit;
     }
 }
 
-// Paksa role tertentu — redirect jika role tidak sesuai
-function requireRole(string|array $roles): void {
-    requireLogin();
+// Fungsi untuk membatasi akses berdasarkan role (misal: hanya admin)
+function requireRole($role) {
+    // 1. Pastikan dia sudah login dulu
+    requireAuth(); 
 
-    $roles = (array) $roles;
-    if (!in_array(currentRole(), $roles)) {
+    // 2. Pastikan role-nya sesuai
+    if (currentRole() !== $role) {
+        // Jika login tapi bukan admin, hentikan akses
         http_response_code(403);
-        die('<h2>403 - Akses Ditolak</h2><p>Kamu tidak punya izin mengakses halaman ini.</p>');
+        die("<h1>403 Forbidden</h1><p>Akses ditolak. Anda bukan " . htmlspecialchars($role) . ".</p>");
     }
 }
 
-// Set session saat login berhasil
-function loginUser(array $user, string $nama): void {
-    session_regenerate_id(true); // cegah session fixation attack
-    $_SESSION['user_id'] = $user['id_user'];
-    $_SESSION['role']    = $user['role'];
-    $_SESSION['nama']    = $nama;
-}
-
-// Hapus session saat logout
-function logoutUser(): void {
-    session_unset();
-    session_destroy();
-    header('Location: /auth/login.php');
-    exit;
+// (Opsional) Mengambil seluruh data user yang login
+function currentUser() {
+    return $_SESSION['user'] ?? null;
 }
