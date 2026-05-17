@@ -6,7 +6,7 @@
     <title>Detail Laporan Magang - E-Logbook</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" href="/WPPL-kelompok5-develop/public/css/style4.css">
+    <link rel="stylesheet" href="/Elogbook_WP3L/public/css/style4.css">
 </head>
 <body class="bg-light">
     <div class="wrapper">
@@ -62,9 +62,9 @@
                                 <label class="text-muted small d-block mb-2">Lampiran Bukti</label>
                                 <?php if (!empty($log['foto_bukti'])): ?>
                                     <div class="text-center bg-light rounded border p-2">
-                                        <img src="/WPPL-kelompok5-develop/public/uploads/foto_bukti/<?= htmlspecialchars($log['foto_bukti']) ?>" class="img-fluid rounded" alt="Bukti Kegiatan" style="max-height: 400px; object-fit: contain;">
+                                        <img src="/Elogbook_WP3L/public/uploads/foto_bukti/<?= htmlspecialchars($log['foto_bukti']) ?>" class="img-fluid rounded" alt="Bukti Kegiatan" style="max-height: 400px; object-fit: contain;">
                                         <div class="mt-3">
-                                            <a href="/WPPL-kelompok5-develop/public/uploads/foto_bukti/<?= htmlspecialchars($log['foto_bukti']) ?>" target="_blank" class="btn btn-outline-primary btn-sm rounded-pill px-4">
+                                            <a href="/Elogbook_WP3L/public/uploads/foto_bukti/<?= htmlspecialchars($log['foto_bukti']) ?>" target="_blank" class="btn btn-outline-primary btn-sm rounded-pill px-4">
                                                 <i class="fa fa-external-link-alt me-2"></i> Buka Gambar Penuh
                                             </a>
                                         </div>

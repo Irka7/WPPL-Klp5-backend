@@ -30,7 +30,7 @@ function loginUser($user, $nama) {
 function requireAuth() {
     if (!isLoggedIn()) {
         // Jika belum login, tendang ke halaman login
-        header("Location: /WPPL-kelompok5-develop/login");
+        header("Location: /Elogbook_WP3L/login");
         exit;
     }
 }

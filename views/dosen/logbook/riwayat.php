@@ -5,7 +5,7 @@
     <title>Riwayat Logbook - E-Logbook JTI</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" href="/WPPL-kelompok5-develop/public/css/style2.css">
+    <link rel="stylesheet" href="/Elogbook_WP3L/public/css/style2.css">
 </head>
 <body>
     <div class="wrapper">
@@ -15,17 +15,17 @@
                 <small class="text-white-50">Dosen Pembimbing</small>
             </div>
             <div class="px-3">
-                <a href="/WPPL-kelompok5-develop/dosen/dashboard" class="nav-link mb-2"><i class="fa fa-home me-2"></i> Dashboard</a>
-                <a href="/WPPL-kelompok5-develop/dosen/logbook" class="nav-link active mb-2"><i class="fa fa-users me-2"></i> Daftar Mahasiswa</a>
+                <a href="/Elogbook_WP3L/dosen/dashboard" class="nav-link mb-2"><i class="fa fa-home me-2"></i> Dashboard</a>
+                <a href="/Elogbook_WP3L/dosen/logbook" class="nav-link active mb-2"><i class="fa fa-users me-2"></i> Daftar Mahasiswa</a>
                 <hr class="bg-white-50">
-                <a href="/WPPL-kelompok5-develop/logout" class="nav-link text-danger"><i class="fa fa-sign-out-alt me-2"></i> Keluar</a>
+                <a href="/Elogbook_WP3L/logout" class="nav-link text-danger"><i class="fa fa-sign-out-alt me-2"></i> Keluar</a>
             </div>
         </nav>
 
         <main class="content">
             <header class="mb-4 d-flex align-items-center justify-content-between">
                 <div class="d-flex align-items-center">
-                    <a href="/WPPL-kelompok5-develop/dosen/logbook/detail?id=<?= $_GET['id'] ?>" class="btn btn-outline-secondary me-3 rounded-circle">
+                    <a href="/Elogbook_WP3L/dosen/logbook/detail?id=<?= $_GET['id'] ?>" class="btn btn-outline-secondary me-3 rounded-circle">
                         <i class="fa fa-arrow-left"></i>
                     </a>
                     <div>
@@ -75,7 +75,7 @@
                                         <?php endif; ?>
                                     </td>
                                     <td class="text-center">
-                                        <a href="/WPPL-kelompok5-develop/dosen/logbook/nilai?id=<?= $log['id_logbook'] ?>" class="btn btn-primary btn-sm rounded-pill px-3">
+                                        <a href="/Elogbook_WP3L/dosen/logbook/nilai?id=<?= $log['id_logbook'] ?>" class="btn btn-primary btn-sm rounded-pill px-3">
                                             <?= $log['verif_dp'] == 'pending' ? 'Validasi' : 'Detail' ?>
                                         </a>
                                     </td>

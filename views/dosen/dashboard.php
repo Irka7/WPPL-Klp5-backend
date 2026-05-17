@@ -15,7 +15,7 @@ error_reporting(E_ALL);
     <title>Dashboard Dosbim - E-Logbook JTI</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" href="/WPPL-kelompok5-develop/public/css/style3.css">
+    <link rel="stylesheet" href="/Elogbook_WP3L/public/css/style3.css">
 </head>
 <body>
     <div class="wrapper">
@@ -25,11 +25,11 @@ error_reporting(E_ALL);
                 <small class="text-white-50">Dosen Pembimbing</small>
             </div>
             <div class="px-3">
-                <a href="/WPPL-kelompok5-develop/dosen/dashboard" class="nav-link active mb-2"><i class="fa fa-home me-2"></i> Dashboard</a>
-                <a href="/WPPL-kelompok5-develop/dosen/logbook" class="nav-link mb-2"><i class="fa fa-users me-2"></i> Daftar Mahasiswa</a>
-                <a href="/WPPL-kelompok5-develop/dosen/logbook/validasi" class="nav-link mb-2"><i class="fa fa-check-double me-2"></i> Validasi Logbook</a>
+                <a href="/Elogbook_WP3L/dosen/dashboard" class="nav-link active mb-2"><i class="fa fa-home me-2"></i> Dashboard</a>
+                <a href="/Elogbook_WP3L/dosen/logbook" class="nav-link mb-2"><i class="fa fa-users me-2"></i> Daftar Mahasiswa</a>
+                <a href="/Elogbook_WP3L/dosen/logbook/validasi" class="nav-link mb-2"><i class="fa fa-check-double me-2"></i> Validasi Logbook</a>
                 <hr class="bg-white-50">
-                <a href="/WPPL-kelompok5-develop/logout" class="nav-link text-danger"><i class="fa fa-sign-out-alt me-2"></i> Keluar</a>
+                <a href="/Elogbook_WP3L/logout" class="nav-link text-danger"><i class="fa fa-sign-out-alt me-2"></i> Keluar</a>
             </div>
         </nav>
 
@@ -96,7 +96,7 @@ error_reporting(E_ALL);
                                             <td><strong><?= htmlspecialchars($log['nama_mhs']) ?></strong></td>
                                             <td><small class="text-muted"><?= htmlspecialchars(substr($log['kegiatan'], 0, 35)) ?>...</small></td>
                                             <td class="text-center">
-                                                <a href="/WPPL-kelompok5-develop/dosen/logbook/nilai?id=<?= $log['id_logbook'] ?>" class="btn btn-primary btn-sm rounded-pill px-3">Validasi</a>
+                                                <a href="/Elogbook_WP3L/dosen/logbook/nilai?id=<?= $log['id_logbook'] ?>" class="btn btn-primary btn-sm rounded-pill px-3">Validasi</a>
                                             </td>
                                         </tr>
                                         <?php endforeach; ?>

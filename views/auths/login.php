@@ -25,8 +25,10 @@
                     <p class="brand-subtitle">Silakan login ke sistem E-Logbook PKL</p>
                 </div>
                 <?php if (!empty($error)): ?>
-                    <div class="alert-error show alert alert-danger"><?= htmlspecialchars($error) ?></div>
-                <?php endif; ?>
+    <div style="background-color: #f8d7da; color: #842029; padding: 12px 16px; margin-bottom: 20px; border-radius: 8px; font-size: 14px; font-weight: 600; display: flex; align-items: center; width: 100%; box-sizing: border-box;">
+        <i class="bi bi-exclamation-circle-fill" style="margin-right: 8px;"></i> <?= $error ?>
+    </div>
+<?php endif; ?>
                 <form action="" method="POST" class="login-form">
                     <input type="hidden" name="csrf_token" value="<?= $_SESSION['csrf_token'] ?? '' ?>"/>
 

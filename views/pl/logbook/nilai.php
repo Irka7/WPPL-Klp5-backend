@@ -6,7 +6,7 @@
     <title>Form Penilaian Logbook - E-Logbook</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" href="/WPPL-kelompok5-develop/public/css/style4.css">
+    <link rel="stylesheet" href="/Elogbook_WP3L/public/css/style4.css">
 </head>
 <body class="bg-light">
     <div class="wrapper">
@@ -42,9 +42,9 @@
                                 <label class="text-muted small d-block mb-2">Foto/Bukti Dukung</label>
                                 <?php if (!empty($log['foto_bukti'])): ?>
                                     <div class="text-center bg-light rounded border p-2">
-                                        <img src="/WPPL-kelompok5-develop/public/uploads/foto_bukti/<?= htmlspecialchars($log['foto_bukti']) ?>" class="img-fluid rounded shadow-sm" alt="Bukti Kegiatan" style="max-height: 400px; object-fit: contain;">
+                                        <img src="/Elogbook_WP3L/public/uploads/foto_bukti/<?= htmlspecialchars($log['foto_bukti']) ?>" class="img-fluid rounded shadow-sm" alt="Bukti Kegiatan" style="max-height: 400px; object-fit: contain;">
                                         <div class="mt-3">
-                                            <a href="/WPPL-kelompok5-develop/public/uploads/foto_bukti/<?= htmlspecialchars($log['foto_bukti']) ?>" target="_blank" class="btn btn-outline-primary btn-sm rounded-pill px-4">Buka Gambar Penuh</a>
+                                            <a href="/Elogbook_WP3L/public/uploads/foto_bukti/<?= htmlspecialchars($log['foto_bukti']) ?>" target="_blank" class="btn btn-outline-primary btn-sm rounded-pill px-4">Buka Gambar Penuh</a>
                                         </div>
                                     </div>
                                 <?php else: ?>
@@ -61,7 +61,7 @@
                         <div class="card border-0 shadow-sm p-4 border-top border-warning border-5">
                             <h5 class="fw-bold mb-4"><i class="fa fa-edit me-2 text-warning"></i> Evaluasi Pembimbing</h5>
                             
-                            <form action="/WPPL-kelompok5-develop/pl/logbook/verify" method="POST">
+                            <form action="/Elogbook_WP3L/pl/logbook/verify" method="POST">
                                 <input type="hidden" name="id_logbook" value="<?= $log['id_logbook'] ?>">
 
                                 <div class="mb-4">

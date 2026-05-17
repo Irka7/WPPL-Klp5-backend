@@ -22,7 +22,7 @@ $totalMhs = count($mhsCount);
     <title>Dashboard Supervisor - E-Logbook</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" href="/WPPL-kelompok5-develop/public/css/style4.css">
+    <link rel="stylesheet" href="/Elogbook_WP3L/public/css/style4.css">
 </head>
 <body>
     <div class="wrapper">
@@ -32,17 +32,17 @@ $totalMhs = count($mhsCount);
                 <small class="text-white-50">Pembimbing Lapangan</small>
             </div>
             <div class="px-3">
-                <a href="/WPPL-kelompok5-develop/pl/dashboard" class="nav-link active mb-2">
+                <a href="/Elogbook_WP3L/pl/dashboard" class="nav-link active mb-2">
                     <i class="fa fa-home me-2"></i> Dashboard
                 </a>
-                <a href="/WPPL-kelompok5-develop/pl/mahasiswa" class="nav-link mb-2">
+                <a href="/Elogbook_WP3L/pl/mahasiswa" class="nav-link mb-2">
                     <i class="fa fa-users me-2"></i> Daftar Mahasiswa
                 </a>
-                <a href="/WPPL-kelompok5-develop/pl/logbook/validasi" class="nav-link mb-2">
+                <a href="/Elogbook_WP3L/pl/logbook/validasi" class="nav-link mb-2">
                     <i class="fa fa-check-double me-2"></i> Validasi Logbook
                 </a>
                 <hr class="bg-white-50">
-                <a href="/WPPL-kelompok5-develop/logout" class="nav-link text-danger">
+                <a href="/Elogbook_WP3L/logout" class="nav-link text-danger">
                     <i class="fa fa-sign-out-alt me-2"></i> Keluar
                 </a>
             </div>
@@ -128,7 +128,7 @@ $totalMhs = count($mhsCount);
                                     <td><?= date('d M Y', strtotime($log['tanggal_kegiatan'])) ?></td>
                                     <td>
                                         <?php if ($log['foto_bukti']): ?>
-                                            <a href="/WPPL-kelompok5-develop/public/uploads/foto_bukti/<?= htmlspecialchars($log['foto_bukti']) ?>" target="_blank" class="text-primary text-decoration-none small"><i class="fa fa-image me-1"></i> Lihat</a>
+                                            <a href="/Elogbook_WP3L/public/uploads/foto_bukti/<?= htmlspecialchars($log['foto_bukti']) ?>" target="_blank" class="text-primary text-decoration-none small"><i class="fa fa-image me-1"></i> Lihat</a>
                                         <?php else: ?>
                                             <span class="text-muted small">-</span>
                                         <?php endif; ?>
@@ -136,12 +136,12 @@ $totalMhs = count($mhsCount);
                                     <td class="text-center">
                                         <?php if ($log['verif_pl'] == 'pending'): ?>
                                             <div class="d-flex justify-content-center gap-2">
-                                                <form action="/WPPL-kelompok5-develop/pl/logbook/verify" method="POST" class="m-0">
+                                                <form action="/Elogbook_WP3L/pl/logbook/verify" method="POST" class="m-0">
                                                     <input type="hidden" name="id_logbook" value="<?= $log['id_logbook'] ?>">
                                                     <input type="hidden" name="status" value="disetujui">
                                                     <button type="submit" class="btn btn-success btn-sm rounded-pill px-3 shadow-sm"><i class="fa fa-check"></i></button>
                                                 </form>
-                                                <form action="/WPPL-kelompok5-develop/pl/logbook/verify" method="POST" class="m-0">
+                                                <form action="/Elogbook_WP3L/pl/logbook/verify" method="POST" class="m-0">
                                                     <input type="hidden" name="id_logbook" value="<?= $log['id_logbook'] ?>">
                                                     <input type="hidden" name="status" value="ditolak">
                                                     <button type="submit" class="btn btn-danger btn-sm rounded-pill px-3 shadow-sm"><i class="fa fa-times"></i></button>

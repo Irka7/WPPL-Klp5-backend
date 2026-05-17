@@ -68,7 +68,7 @@ $recentLogs = $stmtAktivitas->fetchAll();
 <head>
     <meta charset="UTF-8">
     <title>Dashboard Mahasiswa - E-Logbook</title>
-    <link rel="stylesheet" href="/WPPL-kelompok5-develop/public/css/style2.css">
+    <link rel="stylesheet" href="/Elogbook_WP3L/public/css/style2.css">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
@@ -86,13 +86,13 @@ $recentLogs = $stmtAktivitas->fetchAll();
             <h4 class="text-white">ELogbook <br><small style="font-size: 0.7em;">Magang PKL</small></h4>
         </div>
         <ul class="nav flex-column mt-4">
-            <li class="nav-item"><a class="nav-link active" href="/WPPL-kelompok5-develop/mahasiswa/dashboard"><i class="bi bi-house-door-fill me-2"></i> Dashboard</a></li>
-            <li class="nav-item"><a class="nav-link" href="/WPPL-kelompok5-develop/mahasiswa/logbook/create"><i class="bi bi-book me-2"></i> Form Input</a></li>
-            <li class="nav-item"><a class="nav-link" href="/WPPL-kelompok5-develop/mahasiswa/logbook"><i class="bi bi-clock-history me-2"></i> Riwayat Logbook</a></li>
+            <li class="nav-item"><a class="nav-link active" href="/Elogbook_WP3L/mahasiswa/dashboard"><i class="bi bi-house-door-fill me-2"></i> Dashboard</a></li>
+            <li class="nav-item"><a class="nav-link" href="/Elogbook_WP3L/mahasiswa/logbook/create"><i class="bi bi-book me-2"></i> Form Input</a></li>
+            <li class="nav-item"><a class="nav-link" href="/Elogbook_WP3L/mahasiswa/logbook"><i class="bi bi-clock-history me-2"></i> Riwayat Logbook</a></li>
             <li class="nav-item"><a class="nav-link" href="/mahasiswa/profil"><i class="bi bi-person me-2"></i> Profil</a></li>
         </ul>
         <div class="p-3 mt-auto">
-            <a href="/WPPL-kelompok5-develop/logout" class="btn btn-danger w-100">Log Out</a>
+            <a href="/Elogbook_WP3L/logout" class="btn btn-danger w-100">Log Out</a>
         </div>
     </nav>
 

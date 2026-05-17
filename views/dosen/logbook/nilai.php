@@ -6,7 +6,7 @@
     <title>Penilaian Logbook - E-Logbook JTI</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" href="/WPPL-kelompok5-develop/public/css/style2.css">
+    <link rel="stylesheet" href="/Elogbook_WP3L/public/css/style2.css">
 </head>
 <body>
     <div class="wrapper">
@@ -16,11 +16,11 @@
                 <small class="text-white-50">Dosen Pembimbing</small>
             </div>
             <div class="px-3">
-                <a href="/WPPL-kelompok5-develop/dosen/dashboard" class="nav-link mb-2"><i class="fa fa-home me-2"></i> Dashboard</a>
-                <a href="/WPPL-kelompok5-develop/dosen/logbook" class="nav-link mb-2"><i class="fa fa-users me-2"></i> Daftar Mahasiswa</a>
-                <a href="/WPPL-kelompok5-develop/dosen/logbook/validasi" class="nav-link active mb-2"><i class="fa fa-check-double me-2"></i> Validasi Logbook</a>
+                <a href="/Elogbook_WP3L/dosen/dashboard" class="nav-link mb-2"><i class="fa fa-home me-2"></i> Dashboard</a>
+                <a href="/Elogbook_WP3L/dosen/logbook" class="nav-link mb-2"><i class="fa fa-users me-2"></i> Daftar Mahasiswa</a>
+                <a href="/Elogbook_WP3L/dosen/logbook/validasi" class="nav-link active mb-2"><i class="fa fa-check-double me-2"></i> Validasi Logbook</a>
                 <hr class="bg-white-50">
-                <a href="/WPPL-kelompok5-develop/logout" class="nav-link text-danger"><i class="fa fa-sign-out-alt me-2"></i> Keluar</a>
+                <a href="/Elogbook_WP3L/logout" class="nav-link text-danger"><i class="fa fa-sign-out-alt me-2"></i> Keluar</a>
             </div>
         </nav>
 
@@ -60,9 +60,9 @@
                             <h6 class="fw-bold border-bottom pb-2">Lampiran Bukti:</h6>
                             <?php if (!empty($log['foto_bukti'])): ?>
                                 <div class="rounded border bg-light text-center p-3">
-                                    <img src="/WPPL-kelompok5-develop/public/uploads/foto_bukti/<?= htmlspecialchars($log['foto_bukti']) ?>" alt="Bukti Kegiatan" class="img-fluid rounded mb-2" style="max-height: 300px; object-fit: contain;">
+                                    <img src="/Elogbook_WP3L/public/uploads/foto_bukti/<?= htmlspecialchars($log['foto_bukti']) ?>" alt="Bukti Kegiatan" class="img-fluid rounded mb-2" style="max-height: 300px; object-fit: contain;">
                                     <br>
-                                    <a href="/WPPL-kelompok5-develop/public/uploads/foto_bukti/<?= htmlspecialchars($log['foto_bukti']) ?>" target="_blank" class="btn btn-sm btn-primary mt-2"><i class="fa fa-external-link-alt me-2"></i>Lihat Gambar/PDF Penuh</a>
+                                    <a href="/Elogbook_WP3L/public/uploads/foto_bukti/<?= htmlspecialchars($log['foto_bukti']) ?>" target="_blank" class="btn btn-sm btn-primary mt-2"><i class="fa fa-external-link-alt me-2"></i>Lihat Gambar/PDF Penuh</a>
                                 </div>
                             <?php else: ?>
                                 <div class="rounded border bg-light d-flex align-items-center justify-content-center" style="height: 150px;">
@@ -77,7 +77,7 @@
                     <div class="card p-4 border-0 shadow-sm mb-4 border-start border-warning border-5">
                         <h5 class="fw-bold mb-3"><i class="fa fa-edit me-2 text-warning"></i> Berikan Keputusan</h5>
                         
-                        <form action="/WPPL-kelompok5-develop/dosen/logbook/verify" method="POST">
+                        <form action="/Elogbook_WP3L/dosen/logbook/verify" method="POST">
                             <input type="hidden" name="id_logbook" value="<?= $log['id_logbook'] ?>">
 
                             <div class="mb-4">

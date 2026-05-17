@@ -2,7 +2,7 @@
     RewriteEngine On
 
     # Tambahkan baris ini agar Apache tahu di mana root folder aplikasi Anda
-    RewriteBase /WPPL-kelompok5-develop/
+    RewriteBase /Elogbook_WP3L/
 
     # Jika folder fisik tidak ada
     RewriteCond %{REQUEST_FILENAME} !-d

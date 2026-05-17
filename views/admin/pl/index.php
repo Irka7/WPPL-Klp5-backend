@@ -6,7 +6,7 @@
     <title>Kelola PL / Instansi | E-Logbook</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
-    <link rel="stylesheet" href="/WPPL-kelompok5-develop/public/css/style2.css">
+    <link rel="stylesheet" href="/Elogbook_WP3L/public/css/style2.css">
 </head>
 <body>
 
@@ -18,27 +18,27 @@
             <small class="text-white-50">Admin Dashboard</small>
         </div>
         <div class="nav flex-column gap-2 mt-4">
-            <a href="/WPPL-kelompok5-develop/admin/dashboard" class="nav-link text-white-50">
+            <a href="/Elogbook_WP3L/admin/dashboard" class="nav-link text-white-50">
                 <i class="bi bi-grid me-2"></i> Dashboard
             </a>
-            <a href="/WPPL-kelompok5-develop/admin/mahasiswa" class="nav-link text-white-50">
+            <a href="/Elogbook_WP3L/admin/mahasiswa" class="nav-link text-white-50">
                 <i class="bi bi-people me-2"></i> Mahasiswa
             </a>
-            <a href="/WPPL-kelompok5-develop/admin/dosen" class="nav-link text-white-50">
+            <a href="/Elogbook_WP3L/admin/dosen" class="nav-link text-white-50">
                 <i class="bi bi-person-badge me-2"></i> Dosen
             </a>
-            <a href="/WPPL-kelompok5-develop/admin/pl" class="nav-link active text-white" style="background-color: #ffc107; color: #000 !important; border-radius: 8px;">
+            <a href="/Elogbook_WP3L/admin/pl" class="nav-link active text-white" style="background-color: #ffc107; color: #000 !important; border-radius: 8px;">
                 <i class="bi bi-building me-2"></i> PL / Instansi
             </a>
-            <a href="/WPPL-kelompok5-develop/admin/plotting" class="nav-link text-white-50">
+            <a href="/Elogbook_WP3L/admin/plotting" class="nav-link text-white-50">
                 <i class="bi bi-diagram-3 me-2"></i> Plotting
             </a>
-            <a href="/WPPL-kelompok5-develop/admin/monitoring" class="nav-link text-white">
+            <a href="/Elogbook_WP3L/admin/monitoring" class="nav-link text-white">
                 <i class="bi bi-clipboard-data me-2"></i> Monitoring
             </a>
         </div>
         <div class="mt-auto pt-4 position-absolute bottom-0 w-100 start-0 p-3">
-            <a href="/WPPL-kelompok5-develop/logout" class="btn btn-danger w-100">
+            <a href="/Elogbook_WP3L/logout" class="btn btn-danger w-100">
                 <i class="bi bi-box-arrow-left me-2"></i> Logout
             </a>
         </div>
@@ -100,7 +100,7 @@
                                         data-email="<?= htmlspecialchars($p['email']) ?>">
                                         Edit
                                     </button>
-                                    <a href="/WPPL-kelompok5-develop/admin/pl/delete?id=<?= $p['pl_id'] ?>" class="btn btn-sm btn-danger rounded-pill px-3 shadow-sm" onclick="return confirm('Yakin ingin menghapus data PL ini?');">
+                                    <a href="/Elogbook_WP3L/admin/pl/delete?id=<?= $p['pl_id'] ?>" class="btn btn-sm btn-danger rounded-pill px-3 shadow-sm" onclick="return confirm('Yakin ingin menghapus data PL ini?');">
                                         Hapus
                                     </a>
                                 </td>
@@ -122,7 +122,7 @@
 <div class="modal fade" id="modalTambahPL" tabindex="-1">
     <div class="modal-dialog modal-dialog-centered">
         <div class="modal-content border-0 rounded-4 shadow">
-            <form action="/WPPL-kelompok5-develop/admin/pl/create" method="POST">
+            <form action="/Elogbook_WP3L/admin/pl/create" method="POST">
                 <div class="modal-header border-0 pb-0 px-4 pt-4">
                     <h5 class="fw-bold"><i class="bi bi-building-add me-2 text-primary"></i> Tambah PL & Instansi</h5>
                     <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
@@ -163,7 +163,7 @@
 <div class="modal fade" id="modalEditPL" tabindex="-1">
     <div class="modal-dialog modal-dialog-centered">
         <div class="modal-content border-0 rounded-4 shadow">
-            <form action="/WPPL-kelompok5-develop/admin/pl/edit" method="POST">
+            <form action="/Elogbook_WP3L/admin/pl/edit" method="POST">
                 <input type="hidden" name="pl_id" id="edit_id">
                 <div class="modal-header border-0 pb-0 px-4 pt-4">
                     <h5 class="fw-bold"><i class="bi bi-pencil-square me-2 text-warning"></i> Edit PL & Instansi</h5>

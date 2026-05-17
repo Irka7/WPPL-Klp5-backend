@@ -36,10 +36,10 @@ function create() {
         } catch (PDOException $e) {
             $pdo->rollBack();
             // --- KITA MUNCULKAN ERRORNYA DI SINI ---
-            die("<h1>GAGAL MENYIMPAN DATA!</h1><p>Error dari Database: " . $e->getMessage() . "</p><br><a href='/WPPL-kelompok5-develop/admin/dosen'>Kembali</a>");
+            die("<h1>GAGAL MENYIMPAN DATA!</h1><p>Error dari Database: " . $e->getMessage() . "</p><br><a href='/Elogbook_WP3L/admin/dosen'>Kembali</a>");
         }
     }
-    header("Location: /WPPL-kelompok5-develop/admin/dosen");
+    header("Location: /Elogbook_WP3L/admin/dosen");
     exit;
 }
 
@@ -70,7 +70,7 @@ function edit() {
             $pdo->rollBack();
         }
     }
-    header("Location: /WPPL-kelompok5-develop/admin/dosen");
+    header("Location: /Elogbook_WP3L/admin/dosen");
     exit;
 }
 
@@ -86,6 +86,6 @@ function delete() {
             $delStmt->execute([$id_user]);
         }
     }
-    header("Location: /WPPL-kelompok5-develop/admin/dosen");
+    header("Location: /Elogbook_WP3L/admin/dosen");
     exit;
 }

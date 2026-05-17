@@ -73,7 +73,7 @@ function login() {
     //         $stmtPL->execute([$id_user, $nama, $instansi, $jabatan, $no_hp]);
 
     //         $pdo->commit();
-    //         header("Location: /WPPL-kelompok5-develop/login?success=Registrasi Berhasil");
+    //         header("Location: /Elogbook_WP3L/login?success=Registrasi Berhasil");
     //         exit;
     //     } catch (Exception $e) {
     //         $pdo->rollBack();
@@ -105,7 +105,7 @@ function getNamaByRole(PDO $pdo, int $id_user, string $role): string {
 }
 
 function redirectToDashboard(string $role): void {
-    $base_url = '/WPPL-kelompok5-develop'; 
+    $base_url = '/Elogbook_WP3L'; 
     $routes = [
         'mahasiswa'           => $base_url . '/mahasiswa/dashboard',
         'dosen'               => $base_url . '/dosen/dashboard',
@@ -130,6 +130,6 @@ function logout() {
         );
     }
     session_destroy();
-    header("Location: /WPPL-kelompok5-develop/login");
+    header("Location: /Elogbook_WP3L/login");
     exit(); 
 }

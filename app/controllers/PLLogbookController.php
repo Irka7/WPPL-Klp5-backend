@@ -112,7 +112,7 @@ function detail() {
     // Ambil ID dari URL (misal: detail?id=10)
     $id_logbook = $_GET['id'] ?? null;
     if (!$id_logbook) {
-        header("Location: /WPPL-kelompok5-develop/pl/dashboard");
+        header("Location: /Elogbook_WP3L/pl/dashboard");
         exit;
     }
 
@@ -145,7 +145,7 @@ function detailMahasiswa() {
 
     $id_mhs = $_GET['id'] ?? null;
     if (!$id_mhs) {
-        header("Location: /WPPL-kelompok5-develop/pl/mahasiswa");
+        header("Location: /Elogbook_WP3L/pl/mahasiswa");
         exit;
     }
 
@@ -197,7 +197,7 @@ function nilaiLogbook() {
     // Ambil ID Logbook dari URL
     $id_logbook = $_GET['id'] ?? null;
     if (!$id_logbook) {
-        header("Location: /WPPL-kelompok5-develop/pl/logbook/validasi");
+        header("Location: /Elogbook_WP3L/pl/logbook/validasi");
         exit;
     }
 
@@ -241,6 +241,6 @@ function verify() {
         }
     }
     // Kembali ke antrean validasi
-    header("Location: /WPPL-kelompok5-develop/pl/logbook/validasi");
+    header("Location: /Elogbook_WP3L/pl/logbook/validasi");
     exit;
 }

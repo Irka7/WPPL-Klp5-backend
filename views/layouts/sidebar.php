@@ -8,19 +8,19 @@
   <nav>
     <div class="nav-group">
       <div class="nav-label">Menu</div>
-      <a href="/WPPL-kelompok5-develop/" class="nav-item active">
+      <a href="/Elogbook_WP3L/" class="nav-item active">
         <span class="icon">⊞</span> Dashboard
       </a>
-      <a href="/WPPL-kelompok5-develop/admin/plotting" class="nav-item">
+      <a href="/Elogbook_WP3L/admin/plotting" class="nav-item">
         <span class="icon">⇄</span> Plotting
       </a>
-      <a href="/WPPL-kelompok5-develop/admin/mahasiswa" class="nav-item">
+      <a href="/Elogbook_WP3L/admin/mahasiswa" class="nav-item">
         <span class="icon">👤</span> Mahasiswa
       </a>
-      <a href="/WPPL-kelompok5-develop/admin/dosen" class="nav-item">
+      <a href="/Elogbook_WP3L/admin/dosen" class="nav-item">
         <span class="icon">🎓</span> Dosen
       </a>
-      <a href="/WPPL-kelompok5-develop/admin/pl" class="nav-item">
+      <a href="/Elogbook_WP3L/admin/pl" class="nav-item">
         <span class="icon">🏢</span> Pemb. Lapangan
       </a>
     </div>
@@ -41,7 +41,7 @@
         <div class="user-role">Administrator</div>
       </div>
     </div>
-    <a href="/WPPL-kelompok5-develop/logout" class="btn-logout">
+    <a href="/Elogbook_WP3L/logout" class="btn-logout">
       <span>⎋</span> Keluar
     </a>
   </div>

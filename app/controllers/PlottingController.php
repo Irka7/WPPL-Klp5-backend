@@ -37,7 +37,7 @@ function create() {
             // Log error jika perlu
         }
     }
-    header("Location: /WPPL-kelompok5-develop/admin/plotting");
+    header("Location: /Elogbook_WP3L/admin/plotting");
     exit;
 }
 
@@ -56,7 +56,7 @@ function edit() {
             // Log error
         }
     }
-    header("Location: /WPPL-kelompok5-develop/admin/plotting");
+    header("Location: /Elogbook_WP3L/admin/plotting");
     exit;
 }
 
@@ -67,6 +67,6 @@ function delete() {
         $stmt = $pdo->prepare("DELETE FROM plotting WHERE id_plotting = ?");
         $stmt->execute([$id]);
     }
-    header("Location: /WPPL-kelompok5-develop/admin/plotting");
+    header("Location: /Elogbook_WP3L/admin/plotting");
     exit;
 }

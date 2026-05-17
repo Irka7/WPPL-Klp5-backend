@@ -6,7 +6,7 @@
     <title>Detail Profil Mahasiswa - E-Logbook</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" href="/WPPL-kelompok5-develop/public/css/style4.css">
+    <link rel="stylesheet" href="/Elogbook_WP3L/public/css/style4.css">
 </head>
 <body>
     <div class="wrapper">
@@ -16,17 +16,17 @@
                 <small class="text-white-50">Pembimbing Lapangan</small>
             </div>
             <div class="px-3">
-                <a href="/WPPL-kelompok5-develop/pl/dashboard" class="nav-link mb-2">
+                <a href="/Elogbook_WP3L/pl/dashboard" class="nav-link mb-2">
                     <i class="fa fa-home me-2"></i> Dashboard
                 </a>
-                <a href="/WPPL-kelompok5-develop/pl/mahasiswa" class="nav-link active mb-2">
+                <a href="/Elogbook_WP3L/pl/mahasiswa" class="nav-link active mb-2">
                     <i class="fa fa-users me-2"></i> Daftar Mahasiswa
                 </a>
-                <a href="/WPPL-kelompok5-develop/pl/logbook/validasi" class="nav-link mb-2">
+                <a href="/Elogbook_WP3L/pl/logbook/validasi" class="nav-link mb-2">
                     <i class="fa fa-check-double me-2"></i> Validasi Logbook
                 </a>
                 <hr class="bg-white-50">
-                <a href="/WPPL-kelompok5-develop/logout" class="nav-link text-danger">
+                <a href="/Elogbook_WP3L/logout" class="nav-link text-danger">
                     <i class="fa fa-sign-out-alt me-2"></i> Keluar
                 </a>
             </div>
@@ -34,7 +34,7 @@
 
         <main class="content">
             <header class="mb-4 d-flex align-items-center">
-                <a href="/WPPL-kelompok5-develop/pl/mahasiswa" class="btn btn-outline-secondary me-3 rounded-circle shadow-sm" style="width: 45px; height: 45px; display: flex; align-items: center; justify-content: center;">
+                <a href="/Elogbook_WP3L/pl/mahasiswa" class="btn btn-outline-secondary me-3 rounded-circle shadow-sm" style="width: 45px; height: 45px; display: flex; align-items: center; justify-content: center;">
                     <i class="fa fa-arrow-left"></i>
                 </a>
                 <div>
@@ -111,9 +111,9 @@
                                             </td>
                                             <td class="text-center">
                                                 <?php if ($log['verif_pl'] == 'pending'): ?>
-                                                    <a href="/WPPL-kelompok5-develop/pl/logbook/nilai?id=<?= $log['id_logbook'] ?>" class="btn btn-warning btn-sm text-white px-3 rounded-pill fw-bold">Validasi</a>
+                                                    <a href="/Elogbook_WP3L/pl/logbook/nilai?id=<?= $log['id_logbook'] ?>" class="btn btn-warning btn-sm text-white px-3 rounded-pill fw-bold">Validasi</a>
                                                 <?php else: ?>
-                                                    <a href="/WPPL-kelompok5-develop/pl/logbook/detail?id=<?= $log['id_logbook'] ?>" class="btn btn-outline-primary btn-sm px-3 rounded-pill">Detail</a>
+                                                    <a href="/Elogbook_WP3L/pl/logbook/detail?id=<?= $log['id_logbook'] ?>" class="btn btn-outline-primary btn-sm px-3 rounded-pill">Detail</a>
                                                 <?php endif; ?>
                                             </td>
                                         </tr>

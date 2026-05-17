@@ -34,7 +34,7 @@ function create() {
             // Jika mau, bisa set session error di sini
         }
     }
-    header("Location: /WPPL-kelompok5-develop/admin/mahasiswa");
+    header("Location: /Elogbook_WP3L/admin/mahasiswa");
     exit;
 }
 
@@ -66,7 +66,7 @@ function edit() {
             $pdo->rollBack();
         }
     }
-    header("Location: /WPPL-kelompok5-develop/admin/mahasiswa");
+    header("Location: /Elogbook_WP3L/admin/mahasiswa");
     exit;
 }
 
@@ -82,6 +82,6 @@ function delete() {
             $delStmt->execute([$id_user]);
         }
     }
-    header("Location: /WPPL-kelompok5-develop/admin/mahasiswa");
+    header("Location: /Elogbook_WP3L/admin/mahasiswa");
     exit;
 }

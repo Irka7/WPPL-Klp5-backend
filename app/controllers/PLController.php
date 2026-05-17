@@ -41,7 +41,7 @@ function create() {
             $pdo->rollBack();
         }
     }
-    header("Location: /WPPL-kelompok5-develop/admin/pl");
+    header("Location: /Elogbook_WP3L/admin/pl");
     exit;
 }
 
@@ -77,7 +77,7 @@ function edit() {
             $pdo->rollBack();
         }
     }
-    header("Location: /WPPL-kelompok5-develop/admin/pl");
+    header("Location: /Elogbook_WP3L/admin/pl");
     exit;
 }
 
@@ -96,6 +96,6 @@ function delete() {
             $delStmt->execute([$id_user]);
         }
     }
-    header("Location: /WPPL-kelompok5-develop/admin/pl");
+    header("Location: /Elogbook_WP3L/admin/pl");
     exit;
 }

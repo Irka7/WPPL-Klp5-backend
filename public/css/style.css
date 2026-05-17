@@ -20,19 +20,25 @@ body {
 
 /* Sisi Kiri: Foto Gedung */
 .login-side-image {
-    flex: 1.2; /* Lebih lebar sedikit untuk visual */
+    flex: 1.2; 
+    /* JALUR GAMBAR DIPERBAIKI DI SINI (../img/gedung-jti.jpg) */
     background: linear-gradient(rgba(37, 99, 235, 0.4), rgba(30, 64, 175, 0.6)), 
-                url('gedung-jti.jpg') no-repeat center center;
+                url('../img/gedung-jti.jpg') no-repeat center center;
     background-size: cover;
     display: flex;
     align-items: center;
     justify-content: center;
     color: white;
     padding: 40px;
+    height: 100vh;
 }
 
 .image-overlay-text {
     text-align: center;
+    /* Tambahan efek gelap di belakang teks agar lebih estetik */
+    background: rgba(0, 0, 0, 0.2); 
+    padding: 20px 40px;
+    border-radius: 12px;
 }
 
 .image-overlay-text h1 {
@@ -176,3 +182,4 @@ body {
     .login-side-image { display: none; }
     .login-side-form { flex: 1; }
 }
+S
